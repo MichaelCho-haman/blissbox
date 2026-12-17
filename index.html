@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>블리스박스 Bliss Box</title>
+<meta name="description" content="블리스박스(Bliss Box)는 모바일 앱과 토스 미니앱을 만드는 작은 개발 스튜디오입니다.">
+<style>
+  :root { --ink:#1a1a1a; --muted:#6b6b6b; --line:#e4e2dd; --bg:#fbfaf7; --accent:#1f4fd6; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--ink); font:16px/1.65 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR",sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:72px 20px 56px; }
+  header h1 { font-size:34px; letter-spacing:-0.02em; font-weight:700; }
+  header h1 span { color:var(--muted); font-weight:500; font-size:22px; margin-left:8px; }
+  header p { margin-top:10px; font-size:18px; }
+  header p.en { margin-top:2px; color:var(--muted); font-size:15px; }
+  section { margin-top:56px; }
+  h2 { font-size:13px; letter-spacing:0.08em; text-transform:uppercase; color:var(--muted); font-weight:600; padding-bottom:10px; border-bottom:1px solid var(--line); }
+  ul.apps { list-style:none; }
+  ul.apps li { display:flex; justify-content:space-between; align-items:baseline; gap:16px; padding:16px 0; border-bottom:1px solid var(--line); }
+  ul.apps .name { font-weight:600; }
+  ul.apps .desc { display:block; color:var(--muted); font-size:14px; font-weight:400; }
+  ul.apps .links { white-space:nowrap; font-size:14px; }
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  dl { display:grid; grid-template-columns:150px 1fr; }
+  dt, dd { padding:12px 0; border-bottom:1px solid var(--line); }
+  dt { color:var(--muted); font-size:14px; }
+  footer { margin-top:56px; color:var(--muted); font-size:13px; }
+  @media (max-width:520px) { dl { grid-template-columns:1fr; } dt { border-bottom:0; padding-bottom:0; } ul.apps li { flex-direction:column; gap:4px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>블리스박스<span>Bliss Box</span></h1>
+    <p>모바일 앱·토스 미니앱 개발 스튜디오</p>
+    <p class="en">A small studio building mobile apps and Toss mini apps in Korea.</p>
+  </header>
+
+  <section>
+    <h2>앱 · Apps</h2>
+    <ul class="apps">
+      <li><span class="name">오늘의 단어<span class="desc">매일 한 단어를 맞히는 낱말 퍼즐 · 토스 미니앱</span></span>
+        <span class="links"><a href="https://minion.toss.im/n3OGLZhz">토스에서 열기</a> · <a href="https://michaelcho-haman.github.io/privacy-policy/oneul-danueo-toss/">개인정보처리방침</a></span></li>
+      <li><span class="name">한폰타자연습<span class="desc">휴대폰 한글 타자 연습과 랭킹 · 토스 미니앱</span></span>
+        <span class="links"><a href="https://minion.toss.im/FP6r7dP7">토스에서 열기</a> · <a href="https://michaelcho-haman.github.io/privacy-policy/hanphone-typing-toss/">개인정보처리방침</a></span></li>
+      <li><span class="name">응원 LED 전광판<span class="desc">휴대폰을 응원 전광판으로 · 토스 미니앱</span></span>
+        <span class="links"><a href="https://minion.toss.im/5wZwlTby">토스에서 열기</a> · <a href="https://michaelcho-haman.github.io/privacy-policy/champion-led-toss/">개인정보처리방침</a></span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>사업자 정보 · Company</h2>
+    <dl>
+      <dt>상호 Name</dt><dd>블리스박스 (Bliss Box)</dd>
+      <dt>대표자 Representative</dt><dd>김수민 (Sumin Kim)</dd>
+      <dt>사업자등록번호 Business No.</dt><dd>746-59-00837</dd>
+      <dt>D-U-N-S</dt><dd>697355547</dd>
+      <dt>문의 Contact</dt><dd><a href="mailto:jibbimola@gmail.com">jibbimola@gmail.com</a></dd>
+    </dl>
+  </section>
+
+  <footer>© 2026 블리스박스 Bliss Box</footer>
+</main>
+</body>
+</html>
